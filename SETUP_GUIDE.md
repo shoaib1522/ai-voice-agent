@@ -58,6 +58,10 @@ GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ELEVENLABS_API_KEY=sk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
+**Note**: Replace with your actual API keys from:
+- Groq: https://console.groq.com/keys
+- ElevenLabs: https://elevenlabs.io/app/speech-synthesis
+
 ---
 
 ## Step 4: First Run (Download Whisper Model)
